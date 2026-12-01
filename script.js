@@ -1,7 +1,3 @@
-/*
-Author: 23013161
-*/
-
 async function deriveKey(password, salt) {
 
     const encoder = new TextEncoder();
@@ -337,3 +333,10 @@ async function extractData() {
         msg.textContent = "Failed to open image.";
     }
 }
+
+/*
+# Designed and Created by James Stanway
+# Creation assisted by Claude AI
+# https://www.linkedin.com/in/james-stanway-a1a33229b/
+# https://github.com/JimStanway
+*/
